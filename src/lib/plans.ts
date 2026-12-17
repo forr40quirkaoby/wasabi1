@@ -120,7 +120,7 @@ export const freePlan: Plan = {
 
 export const freeSummary = "4GB RAM, 1vCore CPU and 5GB NVMe SSD storage";
 
-export const freeHighlights = ["4GB RAM", "1vCore CPU", "5GB Disk", "24/7 - Sleeping Servers"];
+export const freeHighlights = ["4GB RAM", "1vCore CPU", "5GB Disk"];
 
 export const locationList = locations.map((l) => `${l.city}, ${l.country}`).join(" and ");
 
