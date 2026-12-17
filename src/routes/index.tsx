@@ -92,7 +92,6 @@ function Index() {
               title="Free Minecraft hosting"
               text={`${freeSummary}. ${formatInr(0)} a month.`}
             >
-              <Highlights />
               <span className="pill pill-white">See the free plan</span>
             </FreeCardBody>
           </Link>
