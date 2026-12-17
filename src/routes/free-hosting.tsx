@@ -65,7 +65,6 @@ const CLAIM_STEPS: [string, string][] = [
 ];
 
 const FREE_FAQ: [string, string][] = [
-  ,
   [
     "What do I get on the free plan?",
     `${freeSummary}, the Pterodactyl Panel, manual backup slots and a limited port, on ${FREE_CPU} processors.`,
@@ -130,7 +129,6 @@ function FreeHosting() {
         items={[
           ["4GB RAM", "Memory for your server and the players on it."],
           ["1vCore CPU", `One vCore on ${FREE_CPU} processors.`],
-          ["24/7 - Sleeping Servers", "Listed on the Wisp Free plan."],
           ["5GB NVMe SSD storage", "Your world and plugins are stored on NVMe SSD disks."],
           [
             "Pterodactyl Panel",
