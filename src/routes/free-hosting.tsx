@@ -65,10 +65,7 @@ const CLAIM_STEPS: [string, string][] = [
 ];
 
 const FREE_FAQ: [string, string][] = [
-  [
-    "Does free hosting include 24/7 - Sleeping Servers?",
-    `Yes. 24/7 - Sleeping Servers is listed on the free Minecraft plan, along with ${freeSummary}.`,
-  ],
+  ,
   [
     "What do I get on the free plan?",
     `${freeSummary}, the Pterodactyl Panel, manual backup slots and a limited port, on ${FREE_CPU} processors.`,
