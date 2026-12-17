@@ -1,0 +1,19 @@
+minimumReleaseAge: 1440
+minimumReleaseAgeStrict: true
+blockExoticSubdeps: true
+strictDepBuilds: true
+trustPolicy: no-downgrade
+savePrefix: ""
+
+allowBuilds:
+  esbuild: true
+  workerd: true
+  sharp: false
+
+overrides:
+  rolldown: 1.2.1
+  shell-quote: ">=1.11.0"
+  cross-spawn: 7.1.2
+
+trustPolicyExclude:
+  - "undici-types@6.21.0"

@@ -1,0 +1,165 @@
+# WispHosting
+
+> Minecraft, VPS and application hosting with monthly prices in Indian Rupees. Minecraft, VPS and free servers run in Mumbai, India. Application Hosting runs in Virginia, USA.
+
+Order through a ticket on Discord: https://discord.gg/wisphosting
+
+## Pages
+
+- [Home](https://wisphosting.xyz/)
+- [Minecraft Hosting](https://wisphosting.xyz/minecraft)
+- [VPS Hosting](https://wisphosting.xyz/vps)
+- [Application Hosting](https://wisphosting.xyz/application-hosting)
+- [Free Hosting](https://wisphosting.xyz/free-hosting)
+- [Questions](https://wisphosting.xyz/questions)
+- [Policy](https://wisphosting.xyz/policy)
+
+## Minecraft plans
+
+- Haste: ₹149 per month, 4GB RAM, 150% CPU (1.5 vCPU cores), 10GB NVMe SSD storage, AMD EPYC 7000 @ 3.50GHz+, Standard DDoS Protection, Wisp Premium Panel, Mumbai, IN
+- Strength: ₹209 per month, 6GB RAM, 200% CPU (2 vCPU cores), 15GB NVMe SSD storage, AMD EPYC 7000 @ 3.50GHz+, Standard DDoS Protection, Wisp Premium Panel, Mumbai, IN
+- Absorption: ₹279 per month, 8GB RAM, 250% CPU (2.5 vCPU cores), 20GB NVMe SSD storage, AMD EPYC 7000 @ 3.50GHz+, Standard DDoS Protection, Wisp Premium Panel, Mumbai, IN
+- Resistance: ₹409 per month, 12GB RAM, 300% CPU (3 vCPU cores), 25GB NVMe SSD storage, AMD EPYC 7000 @ 3.50GHz+, Standard DDoS Protection, Wisp Premium Panel, Mumbai, IN
+- Levitation: ₹549 per month, 16GB RAM, 350% CPU (3.5 vCPU cores), 30GB NVMe SSD storage, AMD EPYC 7000 @ 3.50GHz+, Standard DDoS Protection, Wisp Premium Panel, Mumbai, IN
+- Hero: ₹799 per month, 24GB RAM, 400% CPU (4 vCPU cores), 40GB NVMe SSD storage, AMD EPYC 7000 @ 3.50GHz+, Standard DDoS Protection, Wisp Premium Panel, Mumbai, IN
+
+## VPS plans
+
+- Wisp Bit: ₹419 per month, 8GB memory · 2 vCPU, 32GB NVMe SSD storage, DDR4 @ 3200MHz, AMD EPYC 7000 @ 3.50GHz+, 1TB bandwidth, 480Mbps uplink, up and down, Mumbai, IN
+- Wisp Byte: ₹669 per month, 16GB memory · 4 vCPU, 48GB NVMe SSD storage, DDR4 @ 3200MHz, AMD EPYC 7000 @ 3.50GHz+, 1TB bandwidth, 480Mbps uplink, up and down, Mumbai, IN
+- Wisp Kilo: ₹839 per month, 24GB memory · 4 vCPU, 64GB NVMe SSD storage, DDR4 @ 3200MHz, AMD EPYC 7000 @ 3.50GHz+, 1TB bandwidth, 480Mbps uplink, up and down, Mumbai, IN
+- Wisp Mega: ₹1,089 per month, 32GB memory · 6 vCPU, 96GB NVMe SSD storage, DDR4 @ 3200MHz, AMD EPYC 7000 @ 3.50GHz+, 1TB bandwidth, 480Mbps uplink, up and down, Mumbai, IN
+- Wisp Giga: ₹1,339 per month, 64GB memory · 8 vCPU, 128GB NVMe SSD storage, DDR4 @ 3200MHz, AMD EPYC 7000 @ 3.50GHz+, 1TB bandwidth, 480Mbps uplink, up and down, Mumbai, IN
+- Wisp Tera: ₹1,509 per month, 64GB memory · 12 vCPU, 192GB NVMe SSD storage, DDR4 @ 3200MHz, AMD EPYC 7000 @ 3.50GHz+, 1TB bandwidth, 480Mbps uplink, up and down, Mumbai, IN
+
+## Application plans
+
+- Wisp Seed: ₹29 per month, 512MB RAM, 25% CPU (0.25 vCPU cores), 1GB disk, AMD EPYC 7000 @ 3.50GHz+, Node.js or Python, Virginia, USA
+- Wisp Sprout: ₹49 per month, 2GB RAM, 50% CPU (0.5 vCPU cores), 4GB disk, AMD EPYC 7000 @ 3.50GHz+, Node.js or Python, Virginia, USA
+- Wisp Bloom: ₹99 per month, 4GB RAM, 100% CPU (1 vCPU core), 8GB disk, AMD EPYC 7000 @ 3.50GHz+, Node.js or Python, Virginia, USA
+
+## Free plan
+
+- Wisp Free: ₹0 per month, 4GB RAM, 1vCore CPU, 5GB NVMe SSD storage, 24/7 - Sleeping Servers, Pterodactyl Panel, Manual backup slots, Limited port, CPU: Intel Xeon @ 2.40GHz, Mumbai, IN
+
+## Questions and answers
+
+### What are the free Minecraft hosting highlights?
+
+The free plan lists 4GB RAM, 1vCore CPU and 5GB NVMe SSD storage, plus 24/7 - Sleeping Servers, at ₹0 a month.
+
+### Why choose WispHosting?
+
+You get strong specs at a low monthly price. Minecraft hosting starts at ₹149 with 4GB RAM and the Wisp Premium Panel, VPS hosting starts at ₹419 with 2 vCPU, 8GB DDR4 memory, KVM virtualization and full root access, and application hosting for Node.js and Python starts at ₹29. Our Minecraft and VPS services run on AMD EPYC 7000 Series processors, all infrastructure is protected by Standard DDoS Protection of up to 480Gbps*, and you can ask for a refund within 24 hours of purchase. Light on price, heavy on performance.
+
+### What hosting does WispHosting offer?
+
+Minecraft server hosting from ₹149 a month, AMD EPYC VPS hosting from ₹419 a month and application hosting for Node.js and Python from ₹29 a month. There is also a free Minecraft plan.
+
+### Where are your datacenters?
+
+WispHosting has two datacenter locations: Mumbai, India and Virginia, USA. Minecraft, VPS and free servers run in Mumbai, India. Application Hosting runs in Virginia, USA.
+
+### What currency are your prices in?
+
+All prices on this site are in Indian Rupees (₹), per month.
+
+### Is there a free plan?
+
+Yes. The free Minecraft plan comes with 4GB RAM, 1vCore CPU and 5GB NVMe SSD storage and the Pterodactyl Panel. Claim it with /claim in the free-hosting channel on our Discord. See free hosting.
+
+### Is WispHosting protected against DDoS attacks?
+
+Yes. All infrastructure is protected by Standard DDoS Protection of up to 480Gbps*.
+
+### How do I order a server from WispHosting?
+
+Pick a plan, join our Discord at discord.gg/wisphosting and open a purchase ticket. We reply there and set up your service.
+
+### Why do I order through Discord?
+
+Every order is handled in a ticket linked to your Discord account, so we know it's you. Renewals are handled in purchase tickets too.
+
+### How does billing work?
+
+All plans are billed monthly at the price shown on our site. A service that isn't renewed on time may be suspended until payment is made.
+
+### What is your refund policy?
+
+You can ask for a refund within 24 hours of purchase. Request it in your purchase ticket and tell us which service it is for. Later requests, and services suspended or terminated for breaking our policy, are not refunded.
+
+### How do I get support?
+
+Join discord.gg/wisphosting and ask us there. You can also check service status at status.wisphosting.xyz.
+
+### How much does Minecraft server hosting cost?
+
+Per month: Haste ₹149, Strength ₹209, Absorption ₹279, Resistance ₹409, Levitation ₹549, Hero ₹799.
+
+### What is the cheapest Minecraft server hosting plan?
+
+Haste, at ₹149 a month, includes 4GB RAM, 150% CPU, 10GB NVMe SSD storage, Standard DDoS Protection and the Wisp Premium Panel. The free plan costs nothing and has 4GB RAM.
+
+### How much RAM can I get for my Minecraft server?
+
+Plans come with 4GB (Haste), 6GB (Strength), 8GB (Absorption), 12GB (Resistance), 16GB (Levitation), 24GB (Hero) of RAM.
+
+### What CPU do your Minecraft servers use?
+
+They run on AMD EPYC 7000 Series processors, with CPU limits from 150% on Haste to 400% on Hero.
+
+### Do your Minecraft servers have DDoS protection?
+
+Yes. Every Minecraft server includes Standard DDoS Protection of up to 480Gbps*.
+
+### How do I manage my Minecraft server?
+
+Every plan includes the Wisp Premium Panel, where you manage your server.
+
+### How much does application hosting cost?
+
+Per month: Wisp Seed ₹29 (512MB RAM, 25% CPU, 1GB disk), Wisp Sprout ₹49 (2GB RAM, 50% CPU, 4GB disk), Wisp Bloom ₹99 (4GB RAM, 100% CPU, 8GB disk).
+
+### Which languages does application hosting support?
+
+Node.js and Python, on every application plan.
+
+### How much does a VPS cost?
+
+Per month: Wisp Bit ₹419, Wisp Byte ₹669, Wisp Kilo ₹839, Wisp Mega ₹1,089, Wisp Giga ₹1,339, Wisp Tera ₹1,509.
+
+### What specs do your VPS plans have?
+
+Bit: 8GB memory, 2 vCPU, 32GB NVMe SSD storage. Byte: 16GB memory, 4 vCPU, 48GB NVMe SSD storage. Kilo: 24GB memory, 4 vCPU, 64GB NVMe SSD storage. Mega: 32GB memory, 6 vCPU, 96GB NVMe SSD storage. Giga: 64GB memory, 8 vCPU, 128GB NVMe SSD storage. Tera: 64GB memory, 12 vCPU, 192GB NVMe SSD storage. All use DDR4 memory at 3200MHz.
+
+### What processor does your VPS hosting use?
+
+Every plan runs on AMD EPYC 7000 Series vCPUs at 3.50GHz+.
+
+### Is this KVM VPS hosting?
+
+Yes. Each VPS runs on KVM virtualization.
+
+### Do I get root access on my VPS?
+
+Yes. You have full root access to your server.
+
+### How much bandwidth is included with a VPS?
+
+Every plan includes 1TB of bandwidth each month, with a 480Mbps uplink up and down.
+
+### Is my VPS backed up?
+
+An automated snapshot is taken every week. You are still responsible for keeping your own backups.
+
+### Can I host a Minecraft server on a VPS?
+
+Yes. You get full root access, so you can install and manage it yourself. If you'd rather use a ready-made panel, choose a Minecraft Hosting plan.
+
+### What is not allowed on WispHosting servers?
+
+Unlawful use, attacks on other networks (including DDoS), malware, phishing, spam, and anything that harms other customers or our infrastructure.
+
+### What happens to my data if my service is terminated?
+
+Data on a terminated service may be deleted, so keep your own backups.
